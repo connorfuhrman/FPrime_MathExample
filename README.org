@@ -6,3 +6,7 @@ This repository is a bare-bones implementation of the MathOps tutorial which onl
 
 ** Components Created
 Two components are created: ~MathSender~ and ~MathReceiver~.
+
+** License
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0, SPDX ~LicenseRef-MITNC-1.0~).
+See [[file:LICENSE][LICENSE]] for the full terms.
